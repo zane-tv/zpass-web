@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zpass.devlab.vn/sitemap.xml

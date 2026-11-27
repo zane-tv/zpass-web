@@ -1,0 +1,21 @@
+{
+  "name": "ZPass — Zero-Knowledge Vault",
+  "short_name": "ZPass",
+  "description": "Zero-knowledge password, Passkey, 2FA & developer secrets manager synced encrypted to your private Google Drive.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0a09",
+  "theme_color": "#0b0a09",
+  "icons": [
+    {
+      "src": "./zpass-icon.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "./zpass-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

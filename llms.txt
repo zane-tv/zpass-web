@@ -1,0 +1,31 @@
+# ZPass — Zero-Knowledge Vault
+
+> Free, zero-knowledge browser extension for passwords, WebAuthn Passkeys, live 2FA (TOTP), Markdown notes, and developer secrets — encrypted client-side and synced directly to your private Google Drive appDataFolder.
+
+## Official Links
+- Website: https://zpass.devlab.vn/
+- Chrome Web Store: https://chromewebstore.google.com/detail/zpass/fmcadccniojhehkpedlmhkeimfhalbli
+- Privacy Policy: https://zane-tv.github.io/zpass-privacy/
+- Support & Issues: https://github.com/zane-tv/zpass-privacy/issues
+
+## Core Architecture
+- Two-factor client-side key derivation: Master Password + 128-bit Device Secret Key via Argon2id + HKDF-SHA256.
+- Envelope encryption: AES-256-GCM with strict AAD context binding and Just-In-Time (JIT) per-item decryption.
+- Tamper-evident integrity: Ed25519 signed anti-rollback hash chain.
+- Storage & Sync: Offline-first local IndexedDB + optional E2EE sync directly to the user's hidden Google Drive `appDataFolder`. Zero vendor servers, zero tracking, zero telemetry.
+
+## Supported Secret Types
+1. Logins (with MRU inline autofill & anti-phishing homograph shield)
+2. WebAuthn FIDO2 Passkeys (ES256 creation & sign-in)
+3. Live RFC 6238 2FA TOTP Authenticator (30s semantic ring + clipboard auto-clear)
+4. Encrypted Markdown Notes (interactive checklists, tables, code blocks, .md import/export)
+5. Developer `.env` Secrets
+6. SSH Keys (Ed25519)
+7. Payment Cards, Personal Identities & Gmail `+tag` Aliases
+8. Web3 BIP39 Seed Phrases (with Step-Up PIN / Master Password frosted glass gate)
+
+## Offline Migration
+Imports 100% locally in-browser from Proton Pass (including PGP-encrypted `.pgp` & `.zip`), Bitwarden, 1Password (`.1pux` / `.csv`), Google Chrome, Microsoft Edge, Apple Passwords, KeePassXC, LastPass, NordPass, `.zpass`, and `ZDROP2`.
+
+## Author
+Crafted by ZaneDev (@zane-tv).

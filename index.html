@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZPass — Zero-Knowledge Password, Passkey &amp; 2FA Vault</title>
+    <meta
+      name="description"
+      content="Free zero-knowledge password manager, WebAuthn Passkey, 2FA TOTP & developer .env vault. Argon2id + AES-256-GCM synced privately to your Google Drive."
+    />
+    <meta
+      name="keywords"
+      content="zero-knowledge password manager, Google Drive password manager, WebAuthn Passkey extension, 2FA TOTP authenticator, developer .env vault, SSH key manager, Chrome password manager, free password manager, ZPass"
+    />
+    <meta name="author" content="ZaneDev" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#0b0a09" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- Canonical & Multilingual Alternates -->
+    <link rel="canonical" href="https://zpass.devlab.vn/" />
+    <link rel="alternate" hreflang="en" href="https://zpass.devlab.vn/" />
+    <link rel="alternate" hreflang="vi" href="https://zpass.devlab.vn/?lang=vi" />
+    <link rel="alternate" hreflang="x-default" href="https://zpass.devlab.vn/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ZPass" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:url" content="https://zpass.devlab.vn/" />
+    <meta property="og:title" content="ZPass — Zero-Knowledge Password, Passkey &amp; 2FA Vault" />
+    <meta
+      property="og:description"
+      content="Client-side Argon2id + AES-256-GCM + Ed25519 vault synced encrypted to your private Google Drive appDataFolder. Zero vendor servers. Free forever."
+    />
+    <meta property="og:image" content="https://zpass.devlab.vn/og-card.png" />
+    <meta property="og:image:secure_url" content="https://zpass.devlab.vn/og-card.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="ZPass — Zero-Knowledge Password, Passkey, 2FA & Developer Secrets Vault"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://zpass.devlab.vn/" />
+    <meta name="twitter:title" content="ZPass — Zero-Knowledge Password, Passkey &amp; 2FA Vault" />
+    <meta
+      name="twitter:description"
+      content="Free zero-knowledge password, Passkey, 2FA & .env secrets manager synced encrypted directly to your private Google Drive. Zero vendor servers."
+    />
+    <meta name="twitter:image" content="https://zpass.devlab.vn/og-card.png" />
+    <meta
+      name="twitter:image:alt"
+      content="ZPass — Zero-Knowledge Password, Passkey, 2FA & Developer Secrets Vault"
+    />
+
+    <!-- Icons & Web App Manifest -->
+    <link rel="icon" type="image/png" sizes="128x128" href="./zpass-icon.png" />
+    <link rel="apple-touch-icon" sizes="512x512" href="./zpass-icon-512.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://zpass.devlab.vn/#website",
+            "url": "https://zpass.devlab.vn/",
+            "name": "ZPass",
+            "description": "Zero-knowledge password, WebAuthn Passkey, 2FA TOTP & developer secrets manager synced encrypted to your private Google Drive.",
+            "inLanguage": ["en", "vi"]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://zpass.devlab.vn/#software",
+            "name": "ZPass — Zero-Knowledge Vault",
+            "alternateName": "ZPass",
+            "url": "https://zpass.devlab.vn/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/zpass/fmcadccniojhehkpedlmhkeimfhalbli",
+            "installUrl": "https://chromewebstore.google.com/detail/zpass/fmcadccniojhehkpedlmhkeimfhalbli",
+            "applicationCategory": "SecurityApplication",
+            "applicationSubCategory": "Password Manager",
+            "operatingSystem": "Chrome, Edge, Brave, Arc, Vivaldi, Firefox (Windows, macOS, Linux)",
+            "softwareVersion": "1.0.0",
+            "isAccessibleForFree": true,
+            "image": "https://zpass.devlab.vn/og-card.png",
+            "screenshot": [
+              "https://zpass.devlab.vn/screens/studio-dark.png",
+              "https://zpass.devlab.vn/screens/studio-light.png",
+              "https://zpass.devlab.vn/screens/markdown-dev.png",
+              "https://zpass.devlab.vn/screens/watchtower.png",
+              "https://zpass.devlab.vn/screens/autofill-popup.png"
+            ],
+            "description": "Zero-knowledge password, WebAuthn Passkey, RFC 6238 2FA TOTP, Markdown notes, and developer .env & SSH key vault sealed client-side with Argon2id + AES-256-GCM + Ed25519 and synced encrypted directly to your private Google Drive appDataFolder.",
+            "featureList": [
+              "Client-side two-factor key derivation with Argon2id and HKDF-SHA256",
+              "AES-256-GCM envelope encryption with strict AAD binding and Ed25519 anti-rollback chain",
+              "Private encrypted sync to Google Drive appDataFolder with zero vendor servers",
+              "Inline MRU autofill, WebAuthn FIDO2 ES256 Passkeys, and live RFC 6238 2FA TOTP",
+              "8 secret types including Markdown notes, .env configs, Ed25519 SSH keys, Payment Cards, Identities, Gmail +tag Aliases, and Web3 BIP39 Seeds",
+              "Local Watchtower audit with k-Anonymity breach checks, Time-Machine snapshots, and printable Emergency Recovery Card",
+              "100% offline migration from Proton Pass PGP/ZIP, Bitwarden, 1Password, Chrome, Edge, Apple Passwords, KeePass, LastPass, and NordPass"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "ZaneDev",
+              "url": "https://github.com/zane-tv"
+            },
+            "sameAs": [
+              "https://chromewebstore.google.com/detail/zpass/fmcadccniojhehkpedlmhkeimfhalbli",
+              "https://zane-tv.github.io/zpass-privacy/"
+            ]
+          }
+        ]
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-Bmc0xH-v.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/motion-TP5YtA3R.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-CjZjMy4b.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CnyD4icV.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width:760px;margin:48px auto;padding:0 20px;font-family:system-ui,sans-serif;line-height:1.6;">
+        <h1>ZPass — Quiet Certainty. Zero-Knowledge Password, Passkey &amp; 2FA Vault</h1>
+        <p>
+          ZPass is a free, zero-knowledge browser extension for managing passwords, WebAuthn FIDO2 Passkeys,
+          live RFC 6238 2FA TOTP codes, Markdown notes, developer .env secrets, Ed25519 SSH keys, payment cards,
+          identities, Gmail +tag aliases, and Web3 BIP39 seed phrases.
+        </p>
+        <p>
+          Every vault is encrypted locally using Argon2id + HKDF-SHA256 + AES-256-GCM + Ed25519 before syncing
+          directly to your private Google Drive appDataFolder — zero vendor servers, zero telemetry, 100% free forever.
+        </p>
+        <p>
+          <a href="https://chromewebstore.google.com/detail/zpass/fmcadccniojhehkpedlmhkeimfhalbli">Add ZPass to Chrome</a> |
+          <a href="https://zane-tv.github.io/zpass-privacy/">Privacy Policy</a> |
+          <a href="https://github.com/zane-tv/zpass-privacy/issues">Support</a>
+        </p>
+      </main>
+    </noscript>
+  </body>
+</html>
